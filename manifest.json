@@ -1,7 +1,7 @@
 {
   "name": "PickupSound",
   "description": "Tool to play sounds when picking up a valuable item.",
-  "version_number": "1.0.1",
+  "version_number": "1.0.3",
   "dependencies": [],
   "website_url": ""
 }
