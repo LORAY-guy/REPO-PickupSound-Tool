@@ -2,8 +2,6 @@
   "name": "PickupSound",
   "description": "Tool to play sounds when picking up a valuable item.",
   "version_number": "1.0.1",
-  "dependencies": [
-    "Zehs-REPOLib-3.0.4"
-  ],
+  "dependencies": [],
   "website_url": ""
 }
